@@ -16,7 +16,7 @@
 
 | Guide | Content Highlights |
 |-------|---------------------|
-| [Basic Operation](User-Guide#basic) | Playing songs, adjusting settings |
+| [Basic Operation](https://github.com/VanilleIce/ProjectLyrica/wiki/Getting-Started#-loading-your-first-song) | Playing songs, adjusting settings |
 | Advanced Features | Custom key mapping, speed presets |
 | [Troubleshooting](Getting-Started#-troubleshooting-first-run) | Fix common issues and errors |
 
