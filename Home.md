@@ -8,7 +8,7 @@
 |---------|-------------|
 | [Installation Guide](Getting-Started#installation) | Step-by-step setup instructions |
 | [First Run Configuration](Getting-Started#configuration) | Language selection and initial setup |
-| [System Requirements](Getting-Started#requirements) | Hardware and software needs |
+| [System Requirements](Getting-Started#-troubleshooting-first-run) | Hardware and software needs |
 
 ---
 
