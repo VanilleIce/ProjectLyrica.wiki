@@ -28,7 +28,7 @@ When you launch **Project Lyrica** for the first time:
 - Choose your preferred language and click **"Save"**
 
 ## 🖼 Sky Window Detection
-- Ensure *Sky* is running in **windowed mode**
+- Ensure *Sky* is running
 - Project Lyrica will automatically detect the Sky window
 
 ## ⚙️ Initial Settings
@@ -42,10 +42,9 @@ When you launch **Project Lyrica** for the first time:
 
 1. Click **"Select Song"** in the main interface  
 2. Navigate to sample songs:  
-   `ProjectLyrica/resources/Samples/`
+   `ProjectLyrica/resources/Songs/`
 3. Choose a sample song:
    - `Twinkle_Twinkle.skysheet`
-   - `Sky_Theme.json`
 4. Click **"Play"** to begin performance
 
 ```diff
