@@ -50,7 +50,9 @@ When you launch **Project Lyrica** for the first time:
 
 ```diff
 - Important: Sky must be the active window during playback!
-+ Tip: Position your character near a music sheet stand in Home
++ Tip: Position your character near a music sheet stand in Home```
+
+---
 
 ## 🔧 Basic Configuration
 
