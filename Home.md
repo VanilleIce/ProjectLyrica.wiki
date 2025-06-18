@@ -6,29 +6,29 @@
 
 | Section | Description |
 |---------|-------------|
-| [Installation Guide](https://github.com/VanilleIce/ProjectLyrica/wiki/Getting-Started#-installation) | Step-by-step setup instructions |
-| [First Run Configuration](https://github.com/VanilleIce/ProjectLyrica/wiki/Getting-Started#-basic-configuration) | Language selection and initial setup |
-| [System Requirements](https://github.com/VanilleIce/ProjectLyrica/wiki/Getting-Started#%EF%B8%8F-system-requirements) | Hardware and software needs |
+| [Installation Guide](Getting-Started#-installation) | Step-by-step setup instructions |
+| [First Run Configuration](Getting-Started#-first-run-configuration) | Language selection and initial setup |
+| [System Requirements](Getting-Started#-system-requirements) | Hardware and software needs |
 
 ---
 
 ## 🎹 User Guides
 
-| Guide | Content Highlights |
-|-------|---------------------|
-| [Basic Operation](https://github.com/VanilleIce/ProjectLyrica/wiki/Getting-Started#-loading-your-first-song) | Playing songs, adjusting settings |
-| Advanced Features | Custom key mapping, speed presets |
-| [Troubleshooting](Getting-Started#-troubleshooting-first-run) | Fix common issues and errors |
+| Guide | Content Highlights | Link |
+|-------|---------------------|------|
+| Basic Operation | Playing songs, adjusting settings | [View](Getting-Started#-loading-your-first-song) |
+| Advanced Features | Custom key mapping, speed presets | [View](User-Guide#-advanced-features) |
+| Troubleshooting | Fix common issues and errors | [View](Getting-Started#-troubleshooting-first-run) |
 
 ---
 
 ## 🎼 Song Creation Hub
 
-| Resource | Description |
-|----------|-------------|
-| File Formats | .skysheet and .json specifications |
-| Community Library | User-created song repository |
-| [External Tools](https://specy.github.io/skyMusic/blog) | Converters and editors |
+| Resource | Description | Link |
+|----------|-------------|------|
+| File Formats | .skysheet and .json specifications | [Learn](Song-Creation#-file-formats) |
+| Community Library | User-created song repository | [Explore](Community-Resources#-song-library) |
+| External Tools | Converters and editors | [Composer](https://specy.github.io/skyMusic/blog) |
 
 ---
 
@@ -38,7 +38,7 @@
 |----------|---------|------|
 | Discussions | Q&A and idea sharing | [Join](https://github.com/VanilleIce/ProjectLyrica/discussions) |
 | Show and Tell | User creations gallery | [View](https://github.com/VanilleIce/ProjectLyrica/discussions/categories/show-and-tell) |
-| Contributing | How to help the project | [Guide](CONTRIBUTING.md) |
+| Contributing | How to help the project | [Guide](https://github.com/VanilleIce/ProjectLyrica/blob/main/CONTRIBUTING.md) |
 
 ---
 
