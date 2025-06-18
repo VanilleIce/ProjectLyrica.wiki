@@ -17,7 +17,7 @@
 | Guide | Content Highlights |
 |-------|---------------------|
 | [Basic Operation](User-Guide#basic) | Playing songs, adjusting settings |
-| [Advanced Features](User-Guide#advanced) | Custom key mapping, speed presets |
+| Advanced Features | Custom key mapping, speed presets |
 | [Troubleshooting](Troubleshooting) | Fix common issues and errors |
 
 ---
