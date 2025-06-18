@@ -6,9 +6,9 @@
 
 | Section | Description |
 |---------|-------------|
-| [Installation Guide](Getting-Started#installation) | Step-by-step setup instructions |
-| [First Run Configuration](Getting-Started#configuration) | Language selection and initial setup |
-| [System Requirements](Getting-Started#-troubleshooting-first-run) | Hardware and software needs |
+| [Installation Guide](https://github.com/VanilleIce/ProjectLyrica/wiki/Getting-Started#-installation) | Step-by-step setup instructions |
+| [First Run Configuration](https://github.com/VanilleIce/ProjectLyrica/wiki/Getting-Started#-basic-configuration) | Language selection and initial setup |
+| [System Requirements](https://github.com/VanilleIce/ProjectLyrica/wiki/Getting-Started#%EF%B8%8F-system-requirements) | Hardware and software needs |
 
 ---
 
@@ -18,7 +18,7 @@
 |-------|---------------------|
 | [Basic Operation](User-Guide#basic) | Playing songs, adjusting settings |
 | Advanced Features | Custom key mapping, speed presets |
-| [Troubleshooting](Troubleshooting) | Fix common issues and errors |
+| [Troubleshooting](Getting-Started#-troubleshooting-first-run) | Fix common issues and errors |
 
 ---
 
