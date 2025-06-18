@@ -44,7 +44,15 @@
 - [General Questions](Home#-frequently-asked-questions)
 - [Technical Issues](Getting-Started#-troubleshooting-first-run)
 - [Song Creation](Song-Creation#-faq)
-- [License Questions](License#-frequently-asked-questions)
+
+---
+
+## 📜 License & Usage
+- [License Overview](License#-license-overview)
+- [Usage Permissions](License#-usage-permissions)
+- [Commercial Use Policy](License#-commercial-use-policy)
+- [Limitations](License#-limitations)
+- [Contributor Agreement](License#-contributor-agreement)
 
 ---
 
