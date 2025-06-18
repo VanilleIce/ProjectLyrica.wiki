@@ -27,7 +27,7 @@
 | Resource | Description |
 |----------|-------------|
 | File Formats | .skysheet and .json specifications |
-| [Community Library](Community-Resources#songs) | User-created song repository |
+| Community Library | User-created song repository |
 | [External Tools](https://specy.github.io/skyMusic/blog) | Converters and editors |
 
 ---
