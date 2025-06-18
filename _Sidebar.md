@@ -18,7 +18,7 @@
 ## ❓ FAQ
 - [General Questions](Home#-frequently-asked-questions)
 - [Technical Issues](Getting-Started#-troubleshooting-first-run)
-- [Song Creation](Song-Creation#-faq)
+- [Song Creation](https://specy.github.io/skyMusic/blog)
 
 ---
 
